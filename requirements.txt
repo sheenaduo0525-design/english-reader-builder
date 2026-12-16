@@ -1,0 +1,9 @@
+# Optional build tools. A TXT book works with Python 3.10+ alone.
+# PDF
+PyMuPDF>=1.24
+# EPUB
+EbookLib>=0.18
+beautifulsoup4>=4.12
+# Frequency scoring and stemming
+wordfreq>=3.1
+nltk>=3.9
