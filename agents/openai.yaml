@@ -1,0 +1,5 @@
+interface:
+  display_name: "Leaf · English Reader Builder"
+  short_description: "把英文书做成离线阅读网页，点词查义、收藏原句、按章复述"
+  brand_color: "#166048"
+  default_prompt: "用 $english-reader-builder 把附件中的英文书做成适合初学者的单文件阅读台，保留原文，补充简明英语释义与章末复述。"
